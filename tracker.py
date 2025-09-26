@@ -48,4 +48,8 @@ class Tracker:
             new_center_points[object_id] = self.center_points[object_id]
 
         self.center_points = new_center_points.copy()
+
         return objects_bbs_ids
+
+
+#adding a line here at the end.
