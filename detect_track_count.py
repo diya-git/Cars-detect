@@ -104,5 +104,11 @@ while True:
     if cv2.waitKey(1) & 0xFF == 27:
         break
 
+
+#Adding a comment here
+#The lines below are done in everything similar to this
+
+
 cap.release()
+
 cv2.destroyAllWindows()
